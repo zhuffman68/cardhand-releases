@@ -4,18 +4,30 @@ Organize your trading card collection, identify cards, track prices and optional
 
 ## Downloads
 
+[December 26 release](https://github.com/zhuffman68/cardhand-releases/releases/tag/cardhand-2026-12-26-review) · [Original October 20 release](https://github.com/zhuffman68/cardhand-releases/releases/tag/cardhand-2026-10-20)
+
+Choose one installer. Android build 598 and desktop build 600 use the Cardhand review service.
+
 | Platform | Download | Requirements |
 | --- | --- | --- |
-| Android | [Cardhand-Android.apk](https://github.com/zhuffman68/cardhand-releases/releases/download/cardhand-2026-10-20/Cardhand-Android.apk) | Android 8.0 or newer |
-| Linux — Debian / Ubuntu | [Cardhand-Linux-x86_64.deb](https://github.com/zhuffman68/cardhand-releases/releases/download/cardhand-2026-10-20/Cardhand-Linux-x86_64.deb) | Debian/Ubuntu-based desktop, 64-bit x86_64 |
-| Linux — Fedora / RPM | [Cardhand-Linux-x86_64.rpm](https://github.com/zhuffman68/cardhand-releases/releases/download/cardhand-2026-10-20/Cardhand-Linux-x86_64.rpm) | Fedora-compatible RPM desktop, 64-bit x86_64 |
-| Linux — Arch / Manjaro | [Cardhand-Linux-x86_64.pkg.tar.zst](https://github.com/zhuffman68/cardhand-releases/releases/download/cardhand-2026-10-20/Cardhand-Linux-x86_64.pkg.tar.zst) | Arch Linux or Manjaro, 64-bit x86_64 |
+| Windows | [Cardhand-Windows-x64.msi](https://github.com/zhuffman68/cardhand-releases/releases/download/cardhand-2026-12-26-review/Cardhand-Windows-x64.msi) | Windows 11, 64-bit Intel or AMD |
+| Android | [Cardhand-Android.apk](https://github.com/zhuffman68/cardhand-releases/releases/download/cardhand-2026-12-26-review/Cardhand-Android.apk) | Android 8.0 or newer |
+| Linux — Debian / Ubuntu | [Cardhand-Linux-x86_64.deb](https://github.com/zhuffman68/cardhand-releases/releases/download/cardhand-2026-12-26-review/Cardhand-Linux-x86_64.deb) | Debian/Ubuntu-based desktop, 64-bit x86_64 |
+| Linux — Fedora / RPM | [Cardhand-Linux-x86_64.rpm](https://github.com/zhuffman68/cardhand-releases/releases/download/cardhand-2026-12-26-review/Cardhand-Linux-x86_64.rpm) | Fedora-compatible RPM desktop, 64-bit x86_64 |
+| Linux — Arch / Manjaro | [Cardhand-Linux-x86_64.pkg.tar.zst](https://github.com/zhuffman68/cardhand-releases/releases/download/cardhand-2026-12-26-review/Cardhand-Linux-x86_64.pkg.tar.zst) | Arch Linux or Manjaro, 64-bit x86_64 |
 
-Windows, macOS and iOS releases are planned.
+macOS and iOS releases are planned.
 
-These installers connect to Cardhand's review service. Reviewers should use the Cardhand account supplied separately. Your Cardhand login and your eBay seller authorization are separate.
+Reviewers should use the Cardhand account supplied separately. Your Cardhand login and your eBay seller authorization are separate.
 
 ## Installation
+
+### Windows
+
+1. Close Cardhand, including its tray application. Install the [Microsoft Visual C++ x64 runtime](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170) if needed.
+2. Verify the installer checksum. Double-click **Cardhand-Windows-x64.msi** in File Explorer from your normal account. Setup requires an interactive Windows permission prompt. Silent installation is unsupported.
+3. Windows will show an unknown publisher because the evaluation MSI has no Authenticode certificate. Follow your organization’s installation policy. If a publisher certificate is required, choose another platform or request a walkthrough.
+4. Open **Cardhand** from Start.
 
 ### Android
 
@@ -26,7 +38,7 @@ These installers connect to Cardhand's review service. Reviewers should use the 
 
 ### Debian / Ubuntu
 
-Download **Cardhand-Linux-x86_64.deb**. Open a terminal in the folder containing it and run:
+Download **Cardhand-Linux-x86_64.deb**. Open a terminal in the folder containing it and run the following command.
 
 ```sh
 sudo apt install ./Cardhand-Linux-x86_64.deb
@@ -34,7 +46,7 @@ sudo apt install ./Cardhand-Linux-x86_64.deb
 
 ### Fedora / RPM
 
-Download **Cardhand-Linux-x86_64.rpm**. Open a terminal in the folder containing it and run:
+Download **Cardhand-Linux-x86_64.rpm**. Open a terminal in the folder containing it and run the following command.
 
 ```sh
 sudo dnf install ./Cardhand-Linux-x86_64.rpm
@@ -42,13 +54,13 @@ sudo dnf install ./Cardhand-Linux-x86_64.rpm
 
 ### Arch Linux / Manjaro
 
-Download **Cardhand-Linux-x86_64.pkg.tar.zst**. Open a terminal in the folder containing it and run:
+Download **Cardhand-Linux-x86_64.pkg.tar.zst**. Open a terminal in the folder containing it and run the following command.
 
 ```sh
 sudo pacman -U ./Cardhand-Linux-x86_64.pkg.tar.zst
 ```
 
-For all Linux packages, launch **Cardhand** from your application menu. The packages include Java; your package manager installs the required system libraries. Use an X11 desktop or a Wayland desktop with XWayland enabled.
+For all Linux packages, launch **Cardhand** from your application menu. The packages include Java. Your package manager installs the required system libraries. Use an X11 desktop or a Wayland desktop with XWayland enabled.
 
 ## Getting started
 
@@ -77,19 +89,21 @@ Once connected, you can review listings, offers, messages and orders, and use th
 
 ## Known Sandbox limitations
 
-In our Sandbox tests, eBay returned error **10007** during offer acceptance while creating an unpaid order and leaving the offer marked Pending. Successful manual acceptance remains unverified there. Cardhand protects uncertain responses from automatic resending; check the order and offer state before taking another action.
+In our Sandbox tests, eBay returned error **10007** during offer acceptance while creating an unpaid order and leaving the offer marked Pending. Successful manual acceptance remains unverified there. Cardhand protects uncertain responses from automatic resending. Check the order and offer state before taking another action.
 
 Some order-linked messaging is unavailable in eBay Sandbox.
 
 ## Verify your download
 
-Download **SHA256SUMS** into the same folder as your installer. On Linux, check the files you downloaded with:
+Download [SHA256SUMS](https://github.com/zhuffman68/cardhand-releases/releases/download/cardhand-2026-12-26-review/SHA256SUMS) into the same folder as your installer. On Linux, check the files you downloaded with the following command.
 
 ```sh
 sha256sum --ignore-missing -c SHA256SUMS
 ```
 
-The release also includes signed Linux release metadata and its verification key. Those files are optional for ordinary installation.
+On Windows, compare the output of `Get-FileHash .\Cardhand-Windows-x64.msi -Algorithm SHA256` in PowerShell with the MSI entry in the checksums file.
+
+The release includes signed desktop metadata and its verification key. Those files are optional for ordinary installation.
 
 ## Feedback
 
